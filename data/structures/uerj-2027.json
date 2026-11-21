@@ -1,0 +1,73 @@
+{
+  "id": "pvb-structure-uerj-2027",
+  "type": "structure",
+  "examSlug": "uerj",
+  "editionYear": 2027,
+  "phases": [
+    {
+      "key": "phase-1",
+      "label": "1ª fase — Exame de Qualificação",
+      "format": "objective",
+      "durationMinutesPerDay": 240,
+      "maxScore": 20,
+      "subjects": [
+        "Linguagens",
+        "Matemática",
+        "Ciências da Natureza",
+        "Ciências Humanas"
+      ],
+      "notes": [
+        "Ocorre em duas datas no decorrer de 2026 (1º Exame de Qualificação e 2º Exame de Qualificação), com inscrição específica e taxa de R$ 100,00 para cada exame; o candidato pode fazer um ou ambos, sendo obrigatória a aprovação em pelo menos um.",
+        "Prova de múltipla escolha comum a todos os candidatos, com escolha de opção de Língua Estrangeira na inscrição; não há escolha de curso nem opção pelo sistema de cotas nesta fase.",
+        "Início às 09:00 (horário oficial de Brasília/Rio de Janeiro) e duração de 4 horas (240 minutos), com comparecimento recomendado com antecedência mínima de 1 hora e permanência mínima obrigatória de 1 hora em sala.",
+        "É proibida a consulta a qualquer material, inclusive aos livros de literatura indicados.",
+        "A aprovação no Exame de Qualificação não faz inscrição automática no Exame Discursivo, exigindo nova inscrição específica."
+      ]
+    },
+    {
+      "key": "phase-2",
+      "label": "2ª fase — Exame Discursivo",
+      "format": "essay",
+      "days": 1,
+      "subjects": [
+        "Redação",
+        "Duas disciplinas específicas conforme o curso escolhido"
+      ],
+      "notes": [
+        "Aberta somente aos candidatos aprovados em pelo menos um dos Exames de Qualificação, mediante nova inscrição em data a ser divulgada no Edital de Convocação para o Exame Discursivo.",
+        "A escolha do curso e a eventual opção pelo sistema de cotas ocorrem somente nesta fase.",
+        "Realizada em um único dia, composta por uma prova de Redação (comum a todos os candidatos) e duas provas de disciplinas específicas de acordo com o curso escolhido.",
+        "O resultado é válido apenas para o Vestibular Estadual 2027."
+      ]
+    }
+  ],
+  "scoring": [
+    "No Exame de Qualificação, o desempenho é convertido em um de 5 conceitos conforme o percentual de acertos: Conceito A (maior que 70%) vale 20 pontos (aprovado); Conceito B (maior que 60% até 70%) vale 15 pontos (aprovado); Conceito C (maior que 50% até 60%) vale 10 pontos (aprovado); Conceito D (maior que 40% até 50%) vale 5 pontos (aprovado); Conceito E (igual ou menor que 40%) não gera pontuação (reprovado).",
+    "Quem realiza os dois Exames de Qualificação tem considerada apenas a maior pontuação obtida entre eles no cálculo do resultado final.",
+    "O resultado final do Vestibular Estadual 2027 tem caráter eliminatório e classificatório e corresponde à soma da pontuação obtida no Exame de Qualificação com o resultado do Exame Discursivo, conforme o Edital de Convocação do Exame Discursivo.",
+    "Na prova objetiva do Exame de Qualificação, recebe nota zero a questão sem resposta assinalada, com mais de uma resposta marcada ou com emenda ou rasura no cartão de respostas.",
+    "Em caso de anulação de questão do Exame de Qualificação após recursos, a pontuação correspondente é atribuída a todos os candidatos indistintamente.",
+    "Os resultados dos Exames de Qualificação e do Exame Discursivo valem apenas para o Vestibular Estadual 2027."
+  ],
+  "eliminationRules": [
+    "Obter Conceito E (acertos iguais ou inferiores a 40%) nos Exames de Qualificação realizados reprova o candidato e impede a participação no Exame Discursivo.",
+    "Não apresentar documento oficial de identificação original com foto (ou Boletim de Ocorrência original expedido há no máximo 60 dias em caso de perda, furto ou roubo, com identificação especial) elimina o candidato do Exame de Qualificação em realização.",
+    "Chegar após o horário de início da prova (09:00) impede a entrada e elimina o candidato do Exame de Qualificação em realização; não há segunda chamada.",
+    "Sair da sala antes de completar 1 hora do início da prova ou deixar de entregar ao fiscal o cartão de respostas (assinado e com a frase transcrita) e o caderno de questões acarreta eliminação.",
+    "Deixar de guardar objetos pessoais proibidos (como relógio, óculos escuros, telefone celular desligado com alarmes desativados e boné) no envelope plástico lacrado antes de entrar na sala elimina o candidato do Vestibular Estadual 2027.",
+    "É eliminado do Vestibular Estadual 2027 o candidato que usar instrumentos de cálculo, dispositivos eletrônicos, fones de ouvido, wearable tech, livros ou anotações; tiver celular tocando fora do envelope plástico; comunicar-se com outro candidato; fotografar, filmar, registrar ou divulgar imagens ou informações da prova ou do local; usar documentos falsos ou meios ilícitos/fraudulentos; desrespeitar a equipe, autoridades ou candidatos; perturbar a ordem no local; ou sair da sala sem fiscal ou levando material de prova."
+  ],
+  "accessibility": [
+    "Candidatos com deficiência ou necessidades específicas de aprendizagem devem solicitar atendimento especial pelo e-mail atendimentoespecial@dsea.uerj.br (assunto: atendimento especial para realização da prova), dentro do prazo do calendário (Anexo 1), enviando laudo médico legível com parecer descritivo e indicando o atendimento necessário para cada exame em que se inscreverem.",
+    "A solicitação de atendimento especial só pode ser feita após a confirmação do pagamento da taxa de inscrição no sistema do DEPSEA, exceto para candidatos isentos; pedidos sem laudo legível ou fora do prazo são indeferidos, salvo casos fortuitos avaliados pelo DEPSEA.",
+    "Para prova ampliada, o DEPSEA oferece prova impressa em papel tamanho A3 com fonte até corpo 16; quem precisar de tamanho maior deve solicitar apoio de fiscal ledor.",
+    "Para viabilizar o atendimento especial, o candidato pode ser alocado em local diferente do indicado na inscrição, e a exigência de permanência dos 3 últimos candidatos em sala pode ser relativizada quando houver sala individual deferida.",
+    "Candidatas lactantes que precisem amamentar durante a prova devem enviar solicitação com cópia da certidão de nascimento da criança para atendimentoespecial@dsea.uerj.br (assunto: candidata lactante) no prazo do calendário e comparecer com um adulto responsável, que permanecerá com o lactente em sala reservada durante a prova.",
+    "Travestis e transexuais podem solicitar inclusão de nome social no sistema do DEPSEA pelo e-mail atendimentoespecial@dsea.uerj.br (assunto: nome social) no prazo do calendário, conforme o Decreto Estadual nº 43065/2011.",
+    "É assegurado o uso de véu islâmico ou vestimenta religiosa na parte superior da cabeça, desde que o rosto permaneça descoberto e seja franqueada inspeção prévia pela coordenação de aplicação."
+  ],
+  "sourceName": "UERJ — Manual do Candidato e Edital do Exame de Qualificação 2027",
+  "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Manual_1fase_2027_Edital_.pdf",
+  "checkedAt": "2026-11-21",
+  "nature": "official"
+}

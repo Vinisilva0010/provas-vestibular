@@ -1,0 +1,20 @@
+{
+  "id": "pvb-exam-unesp",
+  "type": "exam",
+  "slug": "unesp",
+  "officialName": "Concurso Vestibular Unesp 2027",
+  "shortName": "Unesp",
+  "institution": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" (Unesp), organizado pela Fundação Vunesp",
+  "examFormat": "mixed",
+  "hasStudyPlan": true,
+  "states": [
+    "SP"
+  ],
+  "audience": "Candidatos que estejam cursando o Ensino Médio ou equivalente, ou que possuam Certificado de Conclusão do Ensino Médio, Certificado de Conclusão da Educação de Jovens e Adultos ou Diploma de Curso Superior.",
+  "summary": "Processo seletivo classificatório em duas fases (90 questões objetivas na 1ª fase e 36 questões discursivas mais redação em 2 dias na 2ª fase), com Prova de Habilidades adicional para cursos específicos de Artes, Música, Arquitetura e Urbanismo e Design.",
+  "officialSiteUrl": "https://vestibular.unesp.br",
+  "sourceName": "Unesp — Resolução do Concurso Vestibular 2027",
+  "sourceUrl": "https://vestibular.unesp.br/Home/2027/resolucaovestibularunesp2027.pdf",
+  "checkedAt": "2026-11-21",
+  "nature": "official"
+}

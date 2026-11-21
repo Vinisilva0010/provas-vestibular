@@ -1,0 +1,124 @@
+{
+  "id": "pvb-structure-unesp-2027",
+  "type": "structure",
+  "examSlug": "unesp",
+  "editionYear": 2027,
+  "phases": [
+    {
+      "key": "phase-1",
+      "label": "1ª fase — Prova de Conhecimentos Gerais",
+      "format": "objective",
+      "questionCount": 90,
+      "maxScore": 100,
+      "subjects": [
+        "Língua Portuguesa e Literatura",
+        "Língua Inglesa",
+        "Educação Física",
+        "Arte",
+        "História",
+        "Geografia",
+        "Filosofia",
+        "Sociologia",
+        "Biologia",
+        "Química",
+        "Física",
+        "Matemática"
+      ],
+      "notes": [
+        "Composta por 90 questões objetivas de igual valor, abrangendo as 4 áreas da BNCC: Linguagens e suas tecnologias (Língua Portuguesa e Literatura, Língua Inglesa, Educação Física e Arte), Ciências Humanas e Sociais Aplicadas (História, Geografia, Filosofia e Sociologia), Ciências da Natureza e suas tecnologias (Biologia, Química e Física) e Matemática e suas tecnologias.",
+        "A nota é atribuída na escala de 0 a 100 pontos, e são selecionados para a 2ª fase até 7 vezes o número de vagas do Concurso Vestibular Unesp 2027, em ordem decrescente por sistema de inscrição (SU, SRVEBP e SRVEBP+PPI).",
+        "Nota inferior a 20 pontos na 1ª fase desclassifica o candidato."
+      ]
+    },
+    {
+      "key": "phase-2",
+      "label": "2ª fase — Prova de Conhecimentos Específicos e Redação",
+      "format": "essay",
+      "days": 2,
+      "questionCount": 36,
+      "maxScore": 100,
+      "subjects": [
+        "Redação",
+        "Língua Portuguesa e Literatura",
+        "Língua Inglesa",
+        "Educação Física",
+        "Arte",
+        "História",
+        "Geografia",
+        "Filosofia",
+        "Sociologia",
+        "Biologia",
+        "Química",
+        "Física",
+        "Matemática"
+      ],
+      "notes": [
+        "Realizada em 2 dias, necessariamente em língua portuguesa, composta por 36 questões discursivas de igual valor (de 0 a 72 pontos) e 1 redação de gênero dissertativo (de 0 a 28 pontos), totalizando 100 pontos.",
+        "Contempla as 4 áreas da BNCC: Linguagens e suas tecnologias, Ciências Humanas e Sociais Aplicadas, Ciências da Natureza e suas tecnologias e Matemática e suas tecnologias.",
+        "A redação avalia progressão temática, coerência e coesão, privilegiando a modalidade escrita culta."
+      ]
+    },
+    {
+      "key": "specific-skills",
+      "label": "Prova de Habilidades",
+      "format": "skills",
+      "maxScore": 100,
+      "subjects": [
+        "Arte-Teatro (IA/São Paulo)",
+        "Artes Cênicas — Interpretação Teatral (IA/São Paulo)",
+        "Artes Visuais (IA/São Paulo)",
+        "Música — Licenciatura e Bacharelado (IA/São Paulo)",
+        "Arquitetura e Urbanismo (FAAC/Bauru)",
+        "Design (FAAC/Bauru)",
+        "Artes Visuais (FAAC/Bauru)"
+      ],
+      "notes": [
+        "Obrigatória para todos os candidatos convocados à 2ª fase nos cursos indicados do Instituto de Artes (São Paulo) e da FAAC (Bauru), com nota na escala de 0 a 100 pontos.",
+        "Arte-Teatro e Artes Cênicas (IA/SP): 1 dia por grupo com etapa Escrita Teórica (30 pontos, manhã) e Prática (70 pontos, manhã e das 14:00 às 18:00), com nota mínima de 40 pontos na soma das duas etapas.",
+        "Artes Visuais (IA/SP): duração máxima de 2 horas, com 2 questões de 50 pontos cada (reconhecimento de obras de arte com 5 questões de História da Arte e questão plástica), exigindo nota mínima de 30 pontos.",
+        "Música (IA/SP): 2 componentes presenciais de até 100 pontos cada (Teoria e Percepção Musical com peso 1, em 2 etapas de 1 hora com intervalo de 15 minutos, mínimo de 30 pontos; e componente prático com peso 2 — Oficina de Prática Musical em Licenciatura, Prova de Composição de 2 horas em Composição e Prova de Regência de até 15 minutos em Regência com mínimo de 50 pontos; ou Prova Técnico-Interpretativa e Leitura à Primeira Vista de cerca de 15 minutos em Canto Erudito e Instrumentos com mínimo de 70 pontos).",
+        "Arquitetura e Urbanismo (FAAC/Bauru): das 13:00 às 17:00 sem intervalo, com Desenho de Observação (50 pontos, 13:00 às 15:00) e Desenho de Criação em cores (50 pontos, 15:00 às 17:00), mínimo de 1 hora e máximo de 2 horas por parte.",
+        "Design (FAAC/Bauru): das 13:00 às 17:00, com Desenho de Observação em preto e branco (50 pontos) e Criação em Composição Temática em cores com desenho, colagem e pintura a seco obrigatórios (50 pontos), mínimo de 1 hora e máximo de 2 horas por etapa.",
+        "Artes Visuais (FAAC/Bauru): das 13:00 às 17:00 sem intervalo, com prova teórica de 2 questões (50 pontos, 13:00 às 15:00) e desenho de criação a partir de texto e objeto (50 pontos, 15:00 às 17:00), mínimo de 1 hora e máximo de 2 horas por parte."
+      ]
+    }
+  ],
+  "scoring": [
+    "Todas as 90 questões da Prova de Conhecimentos Gerais (1ª fase) têm o mesmo valor, e a nota é atribuída na escala de 0 a 100 pontos.",
+    "Para quem indicar na inscrição e realizar o Enem 2026, a nota da 1ª fase usada na nota final é calculada por (4 * CG + 1 * Enem) / 5 quando a nota objetiva do Enem (convertida para escala de 0 a 100) for superior a CG, desde que o Inep/MEC disponibilize a nota com antecedência mínima de 10 dias corridos da divulgação dos resultados; nos demais casos, vale apenas CG.",
+    "A nota da 2ª fase vai de 0 a 100 pontos, somando a nota da Redação (0 a 28 pontos) com a nota da Prova de Conhecimentos Específicos (0 a 72 pontos, com as 36 questões discursivas de igual valor).",
+    "Nos cursos sem Prova de Habilidades, a nota final é a média aritmética simples das notas da 1ª e da 2ª fases.",
+    "Nos cursos com Prova de Habilidades (escala de 0 a 100 pontos), a nota final é a média aritmética simples das três notas: 1ª fase, 2ª fase e Prova de Habilidades.",
+    "Candidatos que realizaram Prova de Habilidades e optarem por 2ª opção em curso que não a exige têm a nota recalculada pela média aritmética simples das notas da 1ª e da 2ª fases."
+  ],
+  "eliminationRules": [
+    "Efetivar mais de uma inscrição no Concurso Vestibular Unesp 2027 anula todas as inscrições realizadas.",
+    "Apresentar protocolo, cópia de documento (ainda que autenticada) ou documento não previsto no Artigo 17 acarreta ausência e eliminação.",
+    "Não comparecer a qualquer uma das provas desclassifica o candidato.",
+    "Obter nota inferior a 20 pontos na Prova de Conhecimentos Gerais (1ª fase), nota 0 na Prova de Conhecimentos Específicos (2ª fase) ou nota 0 na Redação desclassifica o candidato.",
+    "Nas Provas de Habilidades, são eliminatórios: nota inferior a 40 pontos em Arte-Teatro ou Artes Cênicas (IA/SP); nota inferior a 30 pontos em Artes Visuais (IA/SP); nota inferior a 30 pontos em Teoria e Percepção Musical ou inferior a 50 pontos na segunda prova de Licenciatura, Composição e Regência em Música (ou inferior a 70 pontos na segunda prova de Canto Erudito e Instrumentos); não apresentação das 4 peças em Canto Erudito; textos ilegíveis nas provas teóricas de Arte-Teatro, Artes Cênicas (IA/SP) e Artes Visuais (FAAC/Bauru); e ausência de desenho, colagem ou pintura a seco na 2ª etapa de Design (FAAC/Bauru), que implica nota zero na etapa.",
+    "Não realizar a matrícula virtual ou a matrícula presencial no prazo, não apresentar os documentos exigidos, não confirmar a autodeclaração no SRVEBP+PPI ou não ser enquadrado pela Comissão Central de Averiguação de características fenotípicas implica perda da vaga, indeferimento da matrícula ou desligamento."
+  ],
+  "quotas": [
+    {
+      "key": "su",
+      "label": "Sistema Universal (SU)",
+      "description": "Sistema geral pelo qual concorrem todos os inscritos, com 3.355 vagas no Concurso Vestibular Unesp 2027, recebendo também eventuais vagas não preenchidas do SRVEBP e do SRVEBP+PPI."
+    },
+    {
+      "key": "srvebp",
+      "label": "Sistema de Reserva de Vagas para Educação Básica Pública (SRVEBP)",
+      "description": "Reserva no mínimo 50% das vagas de cada curso a estudantes que cursaram integralmente o Ensino Médio ou a EJA em escolas públicas brasileiras (sem aceitar certificação pelo Enem); no Anexo I do Vestibular 2027 soma 1.628 vagas na coluna EP além das 867 da coluna EPPPI."
+    },
+    {
+      "key": "srvebp-ppi",
+      "label": "SRVEBP para Pretos, Pardos ou Indígenas (SRVEBP+PPI)",
+      "description": "Reserva no mínimo 35% das vagas do SRVEBP de cada curso (867 vagas no Vestibular 2027) a egressos de escola pública autodeclarados Pretos, Pardos ou Indígenas, condicionada a procedimento de averiguação fenotípica para pretos e pardos ou declaração de 3 lideranças certificada pela Funai para indígenas."
+    }
+  ],
+  "tieBreak": "Em caso de empate na nota final (1ª ou 2ª opção), prevalece sucessivamente: maior nota na 2ª fase; maior nota na Redação; maior nota nos componentes Ciências da Natureza e suas Tecnologias e Matemática e suas Tecnologias da 2ª fase (cursos de Biológicas ou Exatas) ou em Ciências Humanas e Sociais Aplicadas da 2ª fase (cursos de Humanas); e idade mais elevada em anos, meses e dias; na última classificação da 1ª fase, todos os empatados são convocados para a 2ª fase.",
+  "sourceName": "Unesp — Resolução do Concurso Vestibular 2027",
+  "sourceUrl": "https://vestibular.unesp.br/Home/2027/resolucaovestibularunesp2027.pdf",
+  "checkedAt": "2026-11-21",
+  "nature": "official"
+}

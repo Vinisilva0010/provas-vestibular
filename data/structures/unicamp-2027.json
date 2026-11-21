@@ -1,0 +1,137 @@
+{
+  "id": "pvb-structure-unicamp-2027",
+  "type": "structure",
+  "examSlug": "unicamp",
+  "editionYear": 2027,
+  "phases": [
+    {
+      "key": "phase-1",
+      "label": "1ª fase",
+      "format": "objective",
+      "days": 1,
+      "durationMinutesPerDay": 300,
+      "questionCount": 72,
+      "maxScore": 72,
+      "subjects": [
+        "Língua Portuguesa e Literaturas de Língua Portuguesa",
+        "Matemática",
+        "Inglês",
+        "Biologia",
+        "Química",
+        "Física",
+        "História",
+        "Geografia",
+        "Filosofia",
+        "Sociologia"
+      ],
+      "notes": [
+        "Prova única de Conhecimentos Gerais, incluindo questões interdisciplinares.",
+        "Distribuição das 72 questões: 12 de Matemática, 12 de Língua Portuguesa e Literaturas de Língua Portuguesa, 7 de Inglês, 21 de Ciências da Natureza (Biologia, Química e Física) e 20 de Ciências Humanas (História, Geografia, Filosofia e Sociologia).",
+        "Cada questão vale 1 ponto, totalizando no máximo 72 pontos.",
+        "Duração máxima de 5 horas (300 minutos) e permanência mínima de 2 horas (120 minutos)."
+      ]
+    },
+    {
+      "key": "phase-2",
+      "label": "2ª fase",
+      "format": "essay",
+      "days": 2,
+      "durationMinutesPerDay": 300,
+      "questionCount": 28,
+      "subjects": [
+        "Redação",
+        "Língua Portuguesa e Literaturas de Língua Portuguesa",
+        "Inglês",
+        "Ciências da Natureza",
+        "Ciências Humanas",
+        "Matemática",
+        "Biologia",
+        "Química",
+        "Física",
+        "Geografia",
+        "História",
+        "Filosofia",
+        "Sociologia"
+      ],
+      "notes": [
+        "Composta por 28 questões dissertativas (cada uma valendo 4 pontos, divididos em 2 itens de 2 pontos) e 1 prova de Redação (valendo no máximo 12 pontos).",
+        "1º dia (comum a todos): prova de Redação (escolha de 1 entre 2 propostas), 6 questões de Língua Portuguesa e Literaturas de Língua Portuguesa, 2 questões interdisciplinares em língua inglesa e 2 questões interdisciplinares de Ciências da Natureza.",
+        "2º dia (parte comum): 2 questões interdisciplinares de Ciências Humanas e prova de Matemática com 6 questões para Ciências Exatas/Tecnológicas e 4 questões para Ciências Biológicas/Saúde e Ciências Humanas/Artes.",
+        "2º dia (Provas de Conhecimentos Específicos conforme a área da 1ª opção): Ciências Biológicas/Saúde com 7 questões de Biologia e 5 de Química; Ciências Exatas/Tecnológicas com 5 de Física e 5 de Química; Ciências Humanas/Artes com 5 de Geografia, 5 de História, 1 de Filosofia e 1 de Sociologia.",
+        "Duração máxima de 5 horas (300 minutos) e permanência mínima de 2 horas (120 minutos) por dia."
+      ]
+    },
+    {
+      "key": "specific-skills",
+      "label": "Provas de Habilidades Específicas",
+      "format": "skills",
+      "maxScore": 48,
+      "subjects": [
+        "Artes Cênicas",
+        "Artes Visuais",
+        "Dança",
+        "Música"
+      ],
+      "notes": [
+        "Exigidas apenas para cursos escolhidos em 1ª opção em Artes Cênicas, Artes Visuais, Dança e Música; treineiros não participam.",
+        "Música: etapa virtual antes da 1ª fase com envio de 3 vídeos entre 2026-09-14 e 2026-09-30 (mais portfólio para Composição), valendo 48 pontos (Vídeo I até 12, Vídeo II até 12 e Vídeo III até 24), com mínimo de 6 pontos no Vídeo I e 24 pontos no total.",
+        "Artes Cênicas, Artes Visuais e Dança: provas presenciais somente em Campinas entre 2026-12-02 e 2026-12-04, cada uma valendo até 48 pontos.",
+        "Artes Cênicas: Prova Teórica (16 pontos), Prova de Sala de Aula (16 pontos) e Prova de Palco (16 pontos), exigindo no mínimo 5 pontos na Prova Teórica e 5 na Prova de Sala de Aula.",
+        "Dança: Prova de Técnica (18 pontos), Prova de Improvisação com estudo coreográfico prévio (18 pontos) e avaliação Global (12 pontos), exigindo no mínimo 18 pontos no total.",
+        "Artes Visuais: História da Arte (16 pontos), Expressão Plástica (16 pontos) e Entrevista com portfólio (16 pontos), exigindo no mínimo 18 pontos no total."
+      ]
+    }
+  ],
+  "scoring": [
+    "As notas brutas de cada prova da 1ª fase, da 2ª fase, da Redação e de Habilidades Específicas são padronizadas com média 500 e desvio padrão 100 pela fórmula NP = 500 + (N - M) * 100 / DP, excluídas as notas iguais a zero no cálculo da média e do desvio padrão.",
+    "A média (M) e o desvio padrão (DP) são arredondados com precisão de 0,5, e todas as notas padronizadas (NPF1, NPM, NP, NF2 e NPO) são arredondadas com precisão de 0,1.",
+    "A Nota Final da 1ª fase (NF1) corresponde à nota padronizada da 1ª fase (NPF1), exceto para os cursos de Música, nos quais NF1 é a média aritmética entre NPF1 e a nota padronizada de Música (NPM).",
+    "Passam para a 2ª fase, em ordem decrescente de NF1 no curso de 1ª opção, os candidatos com NF1 maior ou igual a 550 pontos, com mínimo de 4 vezes e máximo de 6 vezes o número de vagas (relação candidato/vaga menor que 100), 8 vezes (entre 100 e menos de 200) ou 10 vezes (igual ou superior a 200); treineiros têm limite de 5 vezes as vagas simuladas e exigência mínima de 18 pontos (25%) na 1ª fase.",
+    "A Nota Padronizada de Opção (NPO) define a classificação final em cada opção de curso pela fórmula NPO = 0,15 * NF1 + 0,20 * NR + 0,65 * NF2, em que NR é a nota padronizada da Redação e NF2 é a média ponderada das provas da 2ª fase conforme os pesos do curso no Anexo III (peso 1, 2 ou 3; Habilidades Específicas tem peso 3 quando exigida e 0 nos demais cursos).",
+    "No cálculo da nota da 2ª fase, a prova de História inclui Filosofia e a prova de Geografia inclui Sociologia.",
+    "Cada curso define até 2 disciplinas prioritárias com Nota Mínima de Opção (NMO), que varia de 350 a 600 pontos conforme o curso; na convocação, têm prioridade os candidatos de 1ª opção que atingem a NMO nessas disciplinas.",
+    "Participantes do PAAIS recebem acréscimo de 40 pontos por cursarem todo o Ensino Médio em escola pública brasileira e 20 pontos por cursarem todo o Ensino Fundamental II em escola pública brasileira (cumulativos, até 60 pontos), aplicados na NF1 e repetidos na NR e nas notas padronizadas das provas da NF2 para convocados à 2ª fase.",
+    "Em caso de anulação de questão ou parte de prova, é atribuída a pontuação máxima correspondente (1 ponto na 1ª fase, até 12 pontos na Redação e até 4 pontos por questão na 2ª fase)."
+  ],
+  "eliminationRules": [
+    "Ausência na 1ª fase, obtenção de nota 0 na prova da 1ª fase ou obtenção de pontuação exclusivamente por anulação de questões.",
+    "Ausência ou obtenção de nota 0 em qualquer uma das provas da 2ª fase (Redação, Língua Portuguesa e Literaturas, Matemática, Interdisciplinar e Provas de Conhecimentos Específicos).",
+    "A redação pode ser anulada se o candidato abordar outro tema que não o da proposta escolhida, não cumprir as tarefas e o gênero discursivo solicitados ou apenas reproduzir textos da prova em forma de colagem.",
+    "Ausência, nota 0 ou não atingimento das notas mínimas nas provas de Habilidades Específicas elimina o candidato apenas da 1ª opção (mantendo a concorrência na 2ª opção, se houver): menos de 5 pontos na Prova Teórica ou na Prova de Sala de Aula em Artes Cênicas; menos de 18 pontos no total em Dança ou Artes Visuais; falta de envio, envio incompleto, fora do prazo ou acima do limite de tempo, menos de 6 pontos no Vídeo I ou menos de 24 pontos no total em Música.",
+    "Recusa ao procedimento de identificação civil durante a 2ª fase acarreta anulação da prova e eliminação do vestibular.",
+    "Desrespeito às normas da Resolução, do Manual do Ingresso ou do caderno de questões, uso de meios ilícitos, fraude ou atentar contra a disciplina e a ordem na sala de prova.",
+    "Não comprovação documental dos requisitos do PAAIS na matrícula, autodeclaração étnico-racial não validada pela Comissão de Averiguação (salvo reconvocação excepcional em ampla concorrência caso ainda haja vagas após convocar todos os demais candidatos) ou conclusão prévia de graduação ou pós-graduação em instituição pública brasileira por beneficiário de PAAIS ou cotas.",
+    "Informações inexatas na solicitação de atendimento especializado, dispensa obrigatória dos recursos específicos deferidos durante a prova ou desclassificação por equipe multiprofissional após a 2ª fase quando os recursos não forem considerados pertinentes."
+  ],
+  "quotas": [
+    {
+      "key": "ampla-concorrencia",
+      "label": "Ampla concorrência",
+      "description": "Modalidade geral aberta a todos os inscritos (incluindo os bonificados pelo PAAIS), correspondente a 1.607 a 1.994 das 2.523 vagas do Vestibular Unicamp 2027 e receptora de eventuais vagas reservadas não preenchidas."
+    },
+    {
+      "key": "cotas-etnico-raciais",
+      "label": "Reserva de vagas para pretos e pardos",
+      "description": "Reserva mínima de 15% e máxima de 27,2% das vagas regulares por curso no VU 2027 (de 529 a 916 vagas no total, chegando a 25% e 37,2% no conjunto dos sistemas ou nos cursos sem reserva em outros editais), condicionada à validação de fenótipo pela Comissão de Averiguação e vedada a graduados ou pós-graduados em instituição pública brasileira."
+    },
+    {
+      "key": "paais",
+      "label": "Programa de Ação Afirmativa e Inclusão Social (PAAIS)",
+      "description": "Bonificação facultativa de notas (+20 pontos pelo Ensino Fundamental II e +40 pontos pelo Ensino Médio cursados integral e exclusivamente na rede pública brasileira) cumulável com cotas étnico-raciais e vedada a quem já concluiu graduação ou pós-graduação em instituição pública brasileira."
+    }
+  ],
+  "tieBreak": "Na classificação final, o desempate considera a nota padronizada das disciplinas prioritárias do curso na ordem do Anexo III e, persistindo o empate, as notas padronizadas das provas na ordem do § 3º do Artigo 23; na convocação da 1ª para a 2ª fase, todos os empatados na última colocação são convocados.",
+  "accessibility": [
+    "Candidatos com deficiência ou condições que exijam recursos específicos devem informar a necessidade no Formulário de Inscrição e anexar, em PDF, documento médico emitido em 2025 ou 2026 por especialista na área com descrição da condição, CID ou CIF, indicação justificada dos recursos, assinatura, carimbo e registro no CRM ou conselho de classe.",
+    "Relatórios e exames complementares datados a partir de 2025 podem ser enviados, mas não substituem o documento médico.",
+    "Os recursos previstos incluem caderno de questões com letra ampliada, auxílio para transcrição, tempo adicional de até 20% do tempo regular por dia segundo critérios neuropsicológicos, direito a ledor (leitura da prova, transcrição da redação por ditado e conferência da folha de resposta) e outros recursos conforme necessidade comprovada.",
+    "As solicitações são analisadas por subcomissão de especialistas da Comvest; em caso de indeferimento ou invalidação, cabe recurso em até 48 horas após a publicação do resultado por formulário eletrônico, sem juntada de novos documentos.",
+    "O atendimento deferido é oferecido em todas as cidades de aplicação do vestibular, e o candidato é obrigado a utilizar os recursos concedidos sob pena de desclassificação.",
+    "Quando julgado necessário pela subcomissão, o candidato convocado para a 2ª fase deve passar por avaliação presencial por equipe multiprofissional e interdisciplinar em Campinas após a 2ª fase e antes da divulgação do resultado.",
+    "É assegurado o direito ao uso e à inclusão de nome social no ato da inscrição ou após o ingresso na Unicamp."
+  ],
+  "sourceName": "Unicamp — Resolução do Vestibular 2027",
+  "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/Resolucao-Vestibular-Unicamp-2027.pdf",
+  "checkedAt": "2026-11-21",
+  "nature": "official"
+}
