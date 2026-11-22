@@ -164,7 +164,116 @@ const ufpr: StudyPlanContent = {
   ],
 };
 
-export const studyPlans: Record<string, StudyPlanContent> = { enem, fuvest, ita, ufpr };
+const unicamp: StudyPlanContent = {
+  examSlug: "unicamp",
+  basis:
+    "Na nota final, a 1ª fase vale 15%, a redação 20% e as provas da 2ª fase 65%, com pesos que mudam conforme o curso. Por isso a redação e as matérias da 2ª fase recebem mais horas. Dentro de Natureza ou Humanas, dê mais tempo às provas específicas da sua área.",
+  subjects: [
+    { name: "Redação", share: 0.18, why: "Vale 20% da nota final; você escolhe 1 entre 2 propostas." },
+    { name: "Português e literaturas", share: 0.17, why: "12 questões na 1ª fase e 6 dissertativas no 1º dia da 2ª fase." },
+    { name: "Matemática", share: 0.15, why: "12 questões na 1ª fase e de 4 a 6 dissertativas na 2ª fase, conforme a área." },
+    { name: "Ciências da Natureza (Biologia, Química e Física)", share: 0.22, why: "21 questões na 1ª fase; são as provas específicas de Biológicas e Exatas na 2ª fase." },
+    { name: "Ciências Humanas (História, Geografia, Filosofia e Sociologia)", share: 0.2, why: "20 questões na 1ª fase; são as provas específicas de Humanas e Artes na 2ª fase." },
+    { name: "Inglês", share: 0.08, why: "7 questões na 1ª fase e 2 questões interdisciplinares em inglês na 2ª fase." },
+  ],
+  tasks: {
+    base: [
+      "Revise o conteúdo da 1ª fase, dando mais tempo a Natureza e Humanas, que somam 41 das 72 questões.",
+      "Escreva 1 redação por semana, treinando o gênero pedido em cada proposta.",
+      "Veja na Resolução os pesos e as disciplinas prioritárias do seu curso.",
+    ],
+    practice: [
+      "Resolva provas anteriores da 1ª fase em até 5 horas.",
+      "Treine questões dissertativas de 2 itens, escrevendo a resposta completa.",
+      "Escreva 2 redações por semana.",
+    ],
+    final: [
+      "Simule os dois dias da 2ª fase, com até 5 horas cada.",
+      "Revise só os erros. Não comece matéria nova.",
+      "Confira as datas e o local na aba Calendário.",
+    ],
+  },
+  warnings: [
+    "Para ir à 2ª fase, é preciso nota padronizada de pelo menos 550 pontos na 1ª fase.",
+    "Nota zero em qualquer prova da 2ª fase elimina.",
+    "Cada curso tem até 2 disciplinas prioritárias com nota mínima; confira as do seu na Resolução.",
+  ],
+};
+
+const uerj: StudyPlanContent = {
+  examSlug: "uerj",
+  basis:
+    "A nota final soma os pontos do Exame de Qualificação (até 20, pelo conceito) com os do Exame Discursivo, que tem redação e duas provas específicas do curso, de 20 pontos cada. Por isso a redação e as duas específicas recebem quase metade das horas.",
+  subjects: [
+    { name: "Redação", share: 0.2, why: "Vale 20 pontos no Exame Discursivo e é comum a todos os cursos." },
+    { name: "As duas disciplinas específicas do seu curso", share: 0.25, why: "São duas provas de 20 pontos cada no Exame Discursivo." },
+    { name: "Linguagens (Português, literatura e língua estrangeira)", share: 0.15, why: "Cai no Exame de Qualificação, junto com as leituras indicadas." },
+    { name: "Ciências da Natureza", share: 0.14, why: "Cai no Exame de Qualificação." },
+    { name: "Matemática", share: 0.13, why: "Cai no Exame de Qualificação." },
+    { name: "Ciências Humanas", share: 0.13, why: "Cai no Exame de Qualificação." },
+  ],
+  tasks: {
+    base: [
+      "Leia as obras indicadas: Luanda, Lisboa, Paraíso e O bem-amado.",
+      "Revise as quatro áreas do Exame de Qualificação.",
+      "Descubra quais são as duas disciplinas específicas do seu curso e comece por elas.",
+    ],
+    practice: [
+      "Resolva provas anteriores do Exame de Qualificação em até 4 horas, começando às 9h.",
+      "Treine questões discursivas das duas disciplinas específicas do seu curso.",
+      "Escreva 2 redações por semana.",
+    ],
+    final: [
+      "Simule o Exame Discursivo completo: redação e as duas provas específicas no mesmo dia.",
+      "Revise só os erros. Não comece matéria nova.",
+      "Confira as datas e o local na aba Calendário.",
+    ],
+  },
+  warnings: [
+    "No Exame de Qualificação, acertar 40% ou menos (conceito E) reprova e impede de fazer o Discursivo.",
+    "Quem faz os dois Exames de Qualificação fica com a maior pontuação.",
+    "No Exame de Qualificação, quem chega depois do início da prova, às 9h, não entra.",
+  ],
+};
+
+const unesp: StudyPlanContent = {
+  examSlug: "unesp",
+  basis:
+    "A 1ª e a 2ª fase valem o mesmo na nota final, e as duas cobram as quatro áreas. Na 2ª fase, a redação vale 28 dos 100 pontos. Natureza e Humanas reúnem mais matérias, por isso recebem mais horas.",
+  subjects: [
+    { name: "Redação", share: 0.14, why: "Vale 28 dos 100 pontos da 2ª fase; nota zero desclassifica." },
+    { name: "Português e literatura", share: 0.14, why: "Cai nas duas fases." },
+    { name: "Matemática", share: 0.14, why: "Cai nas duas fases." },
+    { name: "Ciências da Natureza (Biologia, Química e Física)", share: 0.22, why: "Três matérias, cobradas nas duas fases." },
+    { name: "Ciências Humanas (História, Geografia, Filosofia e Sociologia)", share: 0.22, why: "Quatro matérias, cobradas nas duas fases." },
+    { name: "Inglês", share: 0.06, why: "Faz parte de Linguagens, nas duas fases." },
+    { name: "Arte e Educação Física", share: 0.08, why: "Fazem parte de Linguagens, nas duas fases." },
+  ],
+  tasks: {
+    base: [
+      "Revise as quatro áreas, começando pelas que você mais erra.",
+      "Escreva 1 redação dissertativa por semana, cuidando da coerência e da coesão.",
+      "Se for fazer o Enem, indique na inscrição: a nota do Enem pode melhorar a sua 1ª fase.",
+    ],
+    practice: [
+      "Resolva provas anteriores da 1ª fase da Unesp, com 90 questões.",
+      "Treine questões discursivas das quatro áreas, escrevendo respostas completas.",
+      "Escreva 2 redações por semana.",
+    ],
+    final: [
+      "Simule os dois dias da 2ª fase.",
+      "Revise só os erros. Não comece matéria nova.",
+      "Confira as datas e o local na aba Calendário.",
+    ],
+  },
+  warnings: [
+    "Nota abaixo de 20 pontos na 1ª fase desclassifica.",
+    "Nota zero na redação ou na prova de conhecimentos específicos da 2ª fase desclassifica.",
+    "Faltar a qualquer prova desclassifica.",
+  ],
+};
+
+export const studyPlans: Record<string, StudyPlanContent> = { enem, fuvest, ita, ufpr, unicamp, uerj, unesp };
 
 export function getStudyPlan(slug: string): StudyPlanContent | undefined {
   return Object.hasOwn(studyPlans, slug) ? studyPlans[slug] : undefined;
