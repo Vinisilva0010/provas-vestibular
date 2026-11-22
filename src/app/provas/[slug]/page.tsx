@@ -1,3 +1,4 @@
+import { getStudyPlan } from "@/content/study-plans";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AddToCalendar } from "@/components/exam/add-to-calendar";
@@ -57,6 +58,11 @@ export default async function ExamPage({ params }: Props) {
               Site oficial
             </a>
             <AddToCalendar examName={exam.shortName} examSlug={exam.slug} items={dateItems} />
+            {getStudyPlan(exam.slug) && (
+              <ButtonLink href={`/provas/${exam.slug}/plano`} variant="secondary">
+                Plano de estudo
+              </ButtonLink>
+            )}
             <ButtonLink href="/provas" variant="secondary">
               Outras provas
             </ButtonLink>
