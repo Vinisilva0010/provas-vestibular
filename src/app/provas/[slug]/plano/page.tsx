@@ -10,8 +10,9 @@ import { buildExamView } from "@/lib/exam-view";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export function generateStaticParams() {
-  return Object.keys(studyPlans).map((slug) => ({ slug }));
+export async function generateStaticParams() {
+  const dataset = await getDataset();
+  return dataset.exams.filter((exam) => Object.hasOwn(studyPlans, exam.slug)).map((exam) => ({ slug: exam.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
