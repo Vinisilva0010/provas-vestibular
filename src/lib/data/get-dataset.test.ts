@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { getDataset } from "./get-dataset";
@@ -16,7 +16,24 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
+const previewPath = join(process.cwd(), "data-build/preview-dataset.json");
+
 describe("getDataset", () => {
+  // CI runs `npm run data:preview` first; locally the test runs once the file exists.
+  it.skipIf(!existsSync(previewPath))(
+    "loads every exam of the data folder from the local preview, checked by the site's own rules",
+    async () => {
+      vi.stubEnv("PVB_DATA_SOURCE", "preview");
+      const dataset = await getDataset();
+      const slugs = readdirSync(join(process.cwd(), "data/exams"))
+        .map((file) => file.replace(/\.json$/, ""))
+        .sort();
+      expect(dataset.exams.map((exam) => exam.slug).sort()).toEqual(slugs);
+      expect(dataset.editions).toHaveLength(slugs.length);
+      expect(dataset.structures).toHaveLength(slugs.length);
+    },
+  );
+
   it("loads the signed test fixture when asked to", async () => {
     vi.stubEnv("PVB_DATA_SOURCE", "fixture");
     const dataset = await getDataset();

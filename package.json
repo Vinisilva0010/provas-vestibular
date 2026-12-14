@@ -15,6 +15,8 @@
     "test:e2e": "playwright test",
     "data:test": "cargo test --quiet --manifest-path tools/pvb-data/Cargo.toml",
     "data:validate": "cargo run --quiet --manifest-path tools/pvb-data/Cargo.toml -- validate",
+    "data:preview": "cargo run --quiet --manifest-path tools/pvb-data/Cargo.toml -- preview",
+    "dev:preview": "npm run data:preview && PVB_DATA_SOURCE=preview next dev",
     "data": "bash -c 'set -a; [ -f .env.local ] && . ./.env.local; set +a; cargo run --quiet --manifest-path tools/pvb-data/Cargo.toml -- \"$@\"' --"
   },
   "dependencies": {

@@ -167,9 +167,9 @@ impl Store for TechnoworksStore {
     }
 }
 
-#[cfg(test)]
 pub mod memory {
-    //! In-memory store that behaves like the Technoworks API, for tests.
+    //! In-memory store that behaves like the Technoworks API, for tests and
+    //! for the local preview dataset (`pvb-data preview`).
 
     use std::cell::{Cell, RefCell};
     use std::collections::BTreeMap;
@@ -187,6 +187,7 @@ pub mod memory {
         pub fail_patches: Cell<bool>,
     }
 
+    #[cfg_attr(not(test), allow(dead_code))]
     impl MemoryStore {
         pub fn len(&self) -> usize {
             self.items.borrow().len()

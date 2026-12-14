@@ -27,6 +27,13 @@ describe("resolveDataSource", () => {
     );
   });
 
+  it("uses the local preview outside production and refuses it in production", () => {
+    expect(resolveDataSource({ PVB_DATA_SOURCE: "preview" })).toEqual({ kind: "preview" });
+    expect(() => resolveDataSource({ PVB_DATA_SOURCE: "preview", VERCEL_ENV: "production" })).toThrow(
+      "cannot be used in production",
+    );
+  });
+
   it("refuses unknown sources", () => {
     expect(() => resolveDataSource({ PVB_DATA_SOURCE: "mongo" })).toThrow("PVB_DATA_SOURCE");
   });
