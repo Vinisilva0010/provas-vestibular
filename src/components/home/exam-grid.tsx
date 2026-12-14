@@ -12,7 +12,7 @@ const tones: Record<ExamTone, string> = {
   paper: "bg-paper",
 };
 
-const tilts = ["-rotate-1", "rotate-2", "-rotate-2", "rotate-1", "rotate-0", "-rotate-1", "rotate-2"];
+const tilts = ["-rotate-1", "rotate-2", "-rotate-2", "rotate-1", "rotate-0", "-rotate-1", "rotate-2", "-rotate-2", "rotate-1"];
 
 export function ExamGrid() {
   return (
@@ -20,7 +20,7 @@ export function ExamGrid() {
       <div className="flex flex-col-reverse gap-8 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-2xl">
           <h2 className="display-type text-[clamp(2.75rem,7vw,5.5rem)] leading-[0.9]">
-            Sete provas com plano de estudo
+            Nove provas com plano de estudo
           </h2>
           <p className="mt-4 text-xl">
             Para estas, além de datas e regras, o site monta um plano semana a semana até o dia da
@@ -35,7 +35,7 @@ export function ExamGrid() {
           {featuredExams.map((exam, index) => {
             const isLead = index === 0;
             return (
-              <li key={exam.slug} className={cn(isLead && "sm:col-span-2 lg:col-span-1 lg:row-span-2")}>
+              <li key={exam.slug} className={cn(isLead && "sm:col-span-2 lg:col-span-1")}>
                 <Link
                   href={`/provas/${exam.slug}`}
                   className={cn(
@@ -49,7 +49,7 @@ export function ExamGrid() {
                   <span
                     className={cn(
                       "display-type relative leading-[0.9]",
-                      isLead ? "text-8xl lg:mt-24 lg:text-9xl" : "text-6xl",
+                      isLead ? "text-8xl" : "text-6xl",
                     )}
                   >
                     {exam.name}

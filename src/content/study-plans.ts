@@ -273,7 +273,93 @@ const unesp: StudyPlanContent = {
   ],
 };
 
-export const studyPlans: Record<string, StudyPlanContent> = { enem, fuvest, ita, ufpr, unicamp, uerj, unesp };
+
+const ime: StudyPlanContent = {
+  examSlug: "ime",
+  basis:
+    "A nota final vem só da 2ª fase: Matemática tem peso 3, Física e Química peso 2,5 cada, e Português e Inglês peso 1. A 1ª fase só elimina, mas exige um mínimo de acertos em cada matéria. Por isso Matemática recebe mais horas, seguida de Física e Química.",
+  subjects: [
+    { name: "Matemática", share: 0.32, why: "Peso 3 na nota final; na 1ª fase, 15 das 40 questões, com mínimo de 6 acertos." },
+    { name: "Física", share: 0.26, why: "Peso 2,5 na nota final; na 1ª fase, 15 questões, com mínimo de 6 acertos." },
+    { name: "Química", share: 0.24, why: "Peso 2,5 na nota final; na 1ª fase, 10 questões, com mínimo de 4 acertos." },
+    { name: "Português e redação", share: 0.12, why: "Peso 1; redação abaixo de 4,0 elimina." },
+    { name: "Inglês", share: 0.06, why: "Peso 1, com questões de múltipla escolha no último dia." },
+  ],
+  tasks: {
+    base: [
+      "Revise Matemática, Física e Química do ensino médio inteiro, começando pelo que você mais erra.",
+      "Resolva questões discursivas escrevendo a resolução completa, como na 2ª fase.",
+      "Escreva 1 redação a cada duas semanas para não ficar abaixo de 4,0.",
+    ],
+    practice: [
+      "Resolva provas anteriores da 1ª fase do IME em até 5 horas.",
+      "Faça uma prova discursiva anterior por dia, uma matéria de cada vez, como na 2ª fase.",
+      "Leia textos em inglês sobre ciência e tecnologia.",
+    ],
+    final: [
+      "Simule os quatro dias da 2ª fase em dias seguidos.",
+      "Revise só os erros. Não comece matéria nova.",
+      "Confira as datas e o local na aba Calendário.",
+    ],
+  },
+  warnings: [
+    "Na 1ª fase, média abaixo de 5,0, menos de 6 acertos em Matemática ou em Física, ou menos de 4 em Química eliminam.",
+    "Na 2ª fase, nota abaixo de 4,0 em qualquer matéria elimina, e a redação precisa de pelo menos 4,0.",
+    "Depois das provas vêm inspeção de saúde, exame físico e avaliação psicológica: confira no edital os limites de idade e de altura antes de se inscrever.",
+  ],
+};
+
+const ufrgs: StudyPlanContent = {
+  examSlug: "ufrgs",
+  basis:
+    "São nove provas de 15 questões, e o argumento de concorrência dá pesos diferentes a cada prova conforme o curso. Língua Portuguesa e Redação formam uma prova só, em que a redação vale metade. Por isso Português e redação recebem mais horas; depois, dê mais tempo às provas de peso maior no seu curso.",
+  subjects: [
+    { name: "Redação", share: 0.13, why: "Vale metade da prova de Língua Portuguesa e Redação; menos de 4,5 de 15 elimina." },
+    { name: "Língua Portuguesa", share: 0.11, why: "15 questões, que valem a outra metade da prova com a redação." },
+    { name: "Literatura (obras de leitura obrigatória)", share: 0.1, why: "15 questões sobre as obras definidas pela UFRGS." },
+    { name: "Matemática", share: 0.12, why: "15 questões no 1º dia." },
+    { name: "Física", share: 0.09, why: "15 questões no 1º dia." },
+    { name: "Química", share: 0.09, why: "15 questões no 1º dia." },
+    { name: "Biologia", share: 0.09, why: "15 questões no 1º dia." },
+    { name: "História", share: 0.09, why: "15 questões no 1º dia." },
+    { name: "Geografia", share: 0.09, why: "15 questões no 2º dia." },
+    { name: "Língua estrangeira", share: 0.09, why: "15 questões no 2º dia, na língua escolhida na inscrição." },
+  ],
+  tasks: {
+    base: [
+      "Leia as obras de leitura obrigatória da UFRGS, uma de cada vez, anotando temas e personagens.",
+      "Veja no edital os pesos das provas no seu curso e comece pelas de peso maior.",
+      "Escreva 1 redação por semana.",
+    ],
+    practice: [
+      "Resolva provas anteriores da UFRGS, um dia de prova por vez, em até 5h30.",
+      "Escreva 2 redações por semana.",
+      "Anote os assuntos que você mais erra e volte neles.",
+    ],
+    final: [
+      "Simule os dois dias seguidos, começando às 14h30.",
+      "Revise só os erros e as obras obrigatórias. Não comece matéria nova.",
+      "Confira o local e o horário dos portões na aba Calendário.",
+    ],
+  },
+  warnings: [
+    "Não acertar nenhuma questão em alguma das nove provas elimina, e é preciso acertar pelo menos 41 das 135.",
+    "Redação abaixo de 4,5 de 15 elimina.",
+    "Os portões fecham às 14h15 nos dois dias.",
+  ],
+};
+
+export const studyPlans: Record<string, StudyPlanContent> = {
+  enem,
+  fuvest,
+  ita,
+  ime,
+  ufpr,
+  ufrgs,
+  unicamp,
+  uerj,
+  unesp,
+};
 
 export function getStudyPlan(slug: string): StudyPlanContent | undefined {
   return Object.hasOwn(studyPlans, slug) ? studyPlans[slug] : undefined;
