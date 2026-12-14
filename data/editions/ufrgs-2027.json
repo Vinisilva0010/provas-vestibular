@@ -1,0 +1,37 @@
+{
+  "id": "pvb-edition-ufrgs-2027",
+  "type": "edition",
+  "examSlug": "ufrgs",
+  "editionYear": 2027,
+  "howItWorks": "A inscrição é feita pela internet no Portal do Candidato da UFRGS. As provas são em dois dias seguidos, à tarde: no 1º dia, Matemática, Física, Química, Biologia e História; no 2º dia, Língua Portuguesa, Língua Estrangeira, Literatura, Geografia e a Redação. Cada prova recebe um escore, e a classificação usa o argumento de concorrência, que dá pesos diferentes às provas conforme o curso. Quem passa envia os documentos de ingresso pela internet em janeiro.",
+  "vacanciesApprox": 4058,
+  "vacanciesNote": "4.058 vagas em 98 cursos. O vestibular preenche 70% das vagas de cada curso; os outros 30% vão para o SiSU (Enem).",
+  "feeCents": 18000,
+  "feeNote": "Isenção para quem cursou o ensino médio em escola pública ou com bolsa integral e tem renda dentro do limite do edital de isenção; os pedidos foram de 13 de julho a 3 de agosto de 2026.",
+  "documents": [
+    {
+      "label": "Edital COPERSE nº 16/2026 — Vestibular UFRGS 2027",
+      "url": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/08/Edital-COPERSE-n.-16-2026-Vestibular-UFRGS-2027.pdf",
+      "kind": "notice"
+    },
+    {
+      "label": "Manual do Candidato 2027",
+      "url": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/09/Manual_CV_2027.pdf",
+      "kind": "guide"
+    },
+    {
+      "label": "Edital de isenção da taxa",
+      "url": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/06/Edital_IsencaoCV2027.pdf",
+      "kind": "exemption-rules"
+    },
+    {
+      "label": "Guia do Candidato (dias de prova)",
+      "url": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/11/Guia-do-Candidato-Vestibular-UFRGS-Email.pdf",
+      "kind": "guide"
+    }
+  ],
+  "sourceName": "UFRGS — Manual do Candidato do Vestibular UFRGS 2027",
+  "sourceUrl": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/09/Manual_CV_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}

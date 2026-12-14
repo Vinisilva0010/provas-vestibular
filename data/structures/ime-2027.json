@@ -1,0 +1,104 @@
+{
+  "id": "pvb-structure-ime-2027",
+  "type": "structure",
+  "examSlug": "ime",
+  "editionYear": 2027,
+  "phases": [
+    {
+      "key": "phase-1",
+      "label": "1ª fase",
+      "format": "objective",
+      "days": 1,
+      "durationMinutesPerDay": 300,
+      "questionCount": 40,
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Química"
+      ],
+      "notes": [
+        "15 questões de Matemática, 15 de Física e 10 de Química.",
+        "Serve para chegar à 2ª fase; não entra na nota final."
+      ]
+    },
+    {
+      "key": "phase-2",
+      "label": "2ª fase",
+      "format": "mixed",
+      "days": 4,
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Química",
+        "Português",
+        "Redação",
+        "Inglês"
+      ],
+      "notes": [
+        "Matemática, Física e Química são discursivas, uma em cada dia.",
+        "No último dia, Português (múltipla escolha e redação) e Inglês (múltipla escolha), em 4 horas no total."
+      ]
+    },
+    {
+      "key": "phase-3",
+      "label": "Etapas complementares",
+      "format": "skills",
+      "subjects": [
+        "Inspeção de saúde",
+        "Exame de aptidão física",
+        "Avaliação psicológica"
+      ],
+      "notes": [
+        "Feitas no IME, no Rio de Janeiro, pelos aprovados nas provas.",
+        "Quem concorre às vagas reservadas passa também pela confirmação da autodeclaração."
+      ]
+    }
+  ],
+  "scoring": [
+    "A nota final é a média ponderada das notas da 2ª fase: Matemática tem peso 3, Física 2,5, Química 2,5, Português 1 e Inglês 1.",
+    "A redação não soma pontos: ela é avaliada como apta (nota 4,0 ou mais) ou inapta."
+  ],
+  "eliminationRules": [
+    "Na 1ª fase: média abaixo de 5,0 (menos de 20 acertos), ou menos de 6 acertos em Matemática, menos de 6 em Física ou menos de 4 em Química.",
+    "Na 2ª fase: nota abaixo de 4,0 em qualquer matéria.",
+    "Redação considerada inapta (nota abaixo de 4,0).",
+    "Não ser aprovado na inspeção de saúde, no exame de aptidão física ou na avaliação psicológica."
+  ],
+  "quotas": [
+    {
+      "key": "ativa-ac",
+      "label": "Ativa — ampla concorrência",
+      "description": "49 vagas."
+    },
+    {
+      "key": "ativa-pp",
+      "label": "Ativa — pretos e pardos",
+      "description": "18 vagas."
+    },
+    {
+      "key": "ativa-ind-qui",
+      "label": "Ativa — indígenas e quilombolas",
+      "description": "2 vagas para indígenas e 1 para quilombolas."
+    },
+    {
+      "key": "reserva-ac",
+      "label": "Reserva — ampla concorrência",
+      "description": "20 vagas."
+    },
+    {
+      "key": "reserva-pp",
+      "label": "Reserva — pretos e pardos",
+      "description": "8 vagas."
+    },
+    {
+      "key": "reserva-ind-qui",
+      "label": "Reserva — indígenas e quilombolas",
+      "description": "1 vaga para indígenas e 1 para quilombolas."
+    }
+  ],
+  "tieBreak": "Maior nota em Matemática; depois Física, Química, Português e Inglês; por fim, o candidato mais velho.",
+  "sourceName": "IME — Edital nº 2/2026 do Concurso de Admissão CFG/Ativa 2026/2027",
+  "sourceUrl": "https://inscricoes.ime.eb.br/documentos/Edital_CFG_ATIVA_2026_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}

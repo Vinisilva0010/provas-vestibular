@@ -1,0 +1,74 @@
+{
+  "id": "pvb-structure-ufrgs-2027",
+  "type": "structure",
+  "examSlug": "ufrgs",
+  "editionYear": 2027,
+  "phases": [
+    {
+      "key": "exam",
+      "label": "Provas (fase única)",
+      "format": "mixed",
+      "days": 2,
+      "durationMinutesPerDay": 330,
+      "questionCount": 135,
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Química",
+        "Biologia",
+        "História",
+        "Língua Portuguesa",
+        "Língua Estrangeira Moderna",
+        "Literatura em Língua Portuguesa",
+        "Geografia",
+        "Redação"
+      ],
+      "notes": [
+        "Nove provas de múltipla escolha, com 15 questões cada.",
+        "1º dia: Matemática, Física, Química, Biologia e História (75 questões).",
+        "2º dia: Língua Portuguesa, Língua Estrangeira, Literatura e Geografia (60 questões), mais a Redação.",
+        "A prova de Literatura cobra a leitura de obras definidas antes pela UFRGS."
+      ]
+    },
+    {
+      "key": "music",
+      "label": "Prova de Habilitação Específica (só Música)",
+      "format": "skills",
+      "subjects": [
+        "Música"
+      ],
+      "notes": [
+        "Feita antes das provas, a distância, com envio de vídeo.",
+        "Para concorrer em Música, é preciso passar nesta prova e no vestibular."
+      ]
+    }
+  ],
+  "scoring": [
+    "Cada prova recebe um escore padronizado, que compara o seu desempenho com o dos outros candidatos.",
+    "Na prova de Língua Portuguesa e Redação, as 15 questões e a redação valem metade cada; a redação é convertida para uma nota de 0 a 15.",
+    "A classificação usa o argumento de concorrência: uma média dos escores com pesos que mudam conforme o curso, definidos no edital."
+  ],
+  "eliminationRules": [
+    "Não acertar nenhuma questão em alguma das nove provas.",
+    "Acertar menos de 30% das 135 questões, ou seja, menos de 41.",
+    "Ter escore padronizado igual ou menor que zero em qualquer prova objetiva.",
+    "Tirar menos de 30% do máximo na redação, ou seja, menos de 4,5 de 15."
+  ],
+  "quotas": [
+    {
+      "key": "universal",
+      "label": "Acesso universal",
+      "description": "Vagas abertas a todos, preenchidas primeiro."
+    },
+    {
+      "key": "reserved",
+      "label": "Reserva de vagas",
+      "description": "Pelo menos metade das vagas de cada curso, para quem estudou o ensino médio em escola pública, com e sem critério de renda, e com subdivisões para pessoas com deficiência, quilombolas e pretos, pardos e indígenas."
+    }
+  ],
+  "tieBreak": "Maior escore em Língua Portuguesa e Redação; depois, maior escore na Redação.",
+  "sourceName": "UFRGS — Manual do Candidato do Vestibular UFRGS 2027",
+  "sourceUrl": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/09/Manual_CV_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}

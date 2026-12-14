@@ -1,0 +1,20 @@
+{
+  "id": "pvb-exam-ufrgs",
+  "type": "exam",
+  "slug": "ufrgs",
+  "officialName": "Concurso Vestibular UFRGS",
+  "shortName": "UFRGS",
+  "institution": "Universidade Federal do Rio Grande do Sul (UFRGS), com o vestibular organizado pela COPERSE",
+  "examFormat": "mixed",
+  "hasStudyPlan": true,
+  "states": [
+    "RS"
+  ],
+  "audience": "Quem concluiu ou vai concluir o ensino médio e quer uma vaga nos cursos de graduação da UFRGS",
+  "summary": "Vestibular da UFRGS em dois dias seguidos: nove provas de múltipla escolha com 15 questões cada (135 no total) e uma redação. Quem escolhe Música faz antes uma Prova de Habilitação Específica.",
+  "officialSiteUrl": "https://www.ufrgs.br/vestibular",
+  "sourceName": "UFRGS — Manual do Candidato do Vestibular UFRGS 2027",
+  "sourceUrl": "https://www.ufrgs.br/coperse/wp-content/uploads/2026/09/Manual_CV_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}
