@@ -1,9 +1,16 @@
 import { describe, expect, it } from "vitest";
+import { getStudyPlan } from "@/content/study-plans";
 import { coveredExamNames, featuredExams } from "./featured-exams";
 
 describe("featuredExams", () => {
-  it("has the seven exams with a study plan", () => {
-    expect(featuredExams).toHaveLength(7);
+  it("has the nine exams with a study plan", () => {
+    expect(featuredExams).toHaveLength(9);
+  });
+
+  it("links only to exams that have a study plan", () => {
+    for (const exam of featuredExams) {
+      expect(getStudyPlan(exam.slug), exam.slug).toBeDefined();
+    }
   });
 
   it("uses unique, URL-safe slugs", () => {

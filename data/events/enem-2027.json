@@ -90,13 +90,15 @@
     "type": "event",
     "examSlug": "enem",
     "editionYear": 2027,
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-13",
     "nature": "official",
     "key": "result",
     "category": "result",
     "label": "Resultado individual",
-    "status": "not-announced",
+    "status": "announced",
     "sourceName": "Inep — cronograma do Enem 2026",
-    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/orientacoes/cronograma"
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/orientacoes/cronograma",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-18"
   }
 ]

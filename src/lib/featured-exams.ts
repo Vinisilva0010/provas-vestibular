@@ -8,7 +8,7 @@ export type FeaturedExam = {
   tone: ExamTone;
 };
 
-/** The seven exams that get a dedicated study plan. */
+/** The nine exams that get a dedicated study plan. Each links to /provas/<slug>. */
 export const featuredExams: FeaturedExam[] = [
   { slug: "enem", name: "ENEM", summary: "Nota usada no SiSU, no ProUni e no FIES", tone: "sun" },
   { slug: "fuvest", name: "Fuvest", summary: "Vestibular da USP", tone: "coral" },
@@ -20,13 +20,10 @@ export const featuredExams: FeaturedExam[] = [
     summary: "Vestibular da Universidade do Estado do Rio de Janeiro",
     tone: "sun",
   },
-  { slug: "ita-ime", name: "ITA / IME", summary: "Engenharia nas escolas militares", tone: "coral" },
-  {
-    slug: "ufrgs-ufpr",
-    name: "UFRGS / UFPR",
-    summary: "Vestibulares próprios das federais do Sul",
-    tone: "violet",
-  },
+  { slug: "ita", name: "ITA", summary: "Engenharia na escola da Aeronáutica", tone: "coral" },
+  { slug: "ime", name: "IME", summary: "Engenharia na escola do Exército", tone: "violet" },
+  { slug: "ufrgs", name: "UFRGS", summary: "Vestibular da federal do Rio Grande do Sul", tone: "paper" },
+  { slug: "ufpr", name: "UFPR", summary: "Vestibular da federal do Paraná", tone: "sun" },
 ];
 
 /** Every exam and program the site covers, used in the scrolling strip. */

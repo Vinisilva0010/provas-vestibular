@@ -1,0 +1,20 @@
+{
+  "id": "pvb-exam-ime",
+  "type": "exam",
+  "slug": "ime",
+  "officialName": "Concurso de Admissão aos Cursos de Formação e Graduação do Instituto Militar de Engenharia (CA/CFG)",
+  "shortName": "IME",
+  "institution": "Instituto Militar de Engenharia (IME), do Exército Brasileiro",
+  "examFormat": "mixed",
+  "hasStudyPlan": true,
+  "states": [
+    "RJ"
+  ],
+  "audience": "Quem concluiu ou vai concluir o ensino médio até a matrícula e cumpre os limites de idade (de 16 a 22 anos na Ativa e de 16 a 21 anos na Reserva, nas datas do edital), de altura e de saúde",
+  "summary": "Concurso do IME em duas fases de provas: a 1ª com 40 questões de múltipla escolha de Matemática, Física e Química; a 2ª com provas discursivas de Matemática, Física e Química, uma por dia, e um dia de Português (com redação) e Inglês. Depois vêm inspeção de saúde, exame físico e avaliação psicológica no IME, no Rio de Janeiro.",
+  "officialSiteUrl": "https://inscricoes.ime.eb.br/cfg",
+  "sourceName": "IME — Edital nº 2/2026 do Concurso de Admissão CFG/Ativa 2026/2027",
+  "sourceUrl": "https://inscricoes.ime.eb.br/documentos/Edital_CFG_ATIVA_2026_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}

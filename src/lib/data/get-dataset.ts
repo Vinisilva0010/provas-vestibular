@@ -28,8 +28,9 @@ export async function getDataset(): Promise<Dataset> {
 
   const source = resolveDataSource(process.env);
 
-  if (source.kind === "fixture") {
-    const fixture = JSON.parse(await readProjectFile("test-vectors/dataset.json")) as Fixture;
+  if (source.kind === "fixture" || source.kind === "preview") {
+    const path = source.kind === "fixture" ? "test-vectors/dataset.json" : "data-build/preview-dataset.json";
+    const fixture = JSON.parse(await readProjectFile(path)) as Fixture;
     const fetchItem: FetchItem = async (reference) => fixture.items[reference] ?? null;
     return loadDataset({
       fetchItem,

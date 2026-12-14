@@ -55,13 +55,15 @@
     "type": "event",
     "examSlug": "ufpr",
     "editionYear": 2027,
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-13",
     "nature": "official",
     "key": "result",
     "category": "result",
-    "label": "Resultado",
-    "status": "not-announced",
+    "label": "Classificação final",
+    "status": "announced",
     "sourceName": "UFPR — Edital nº 50/2026-NC/PROGRAP (Vestibular UFPR 2027)",
-    "sourceUrl": "https://servicos.nc.ufpr.br/PortalNC/obterDocumento?pub=9363"
+    "sourceUrl": "https://servicos.nc.ufpr.br/PortalNC/obterDocumento?pub=9363",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15"
   }
 ]

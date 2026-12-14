@@ -6,7 +6,7 @@
   "howItWorks": "As inscrições no Concurso Vestibular Unesp 2027 são feitas exclusivamente pela internet, no site da Fundação Vunesp (www.vunesp.com.br), indicando o curso pretendido, a cidade de prova e a eventual opção pelo Sistema de Reserva de Vagas para Educação Básica Pública (SRVEBP e SRVEBP+PPI). A seleção ocorre em duas fases: 1ª fase com 90 questões objetivas de Conhecimentos Gerais e 2ª fase em dois dias com 36 questões discursivas de Conhecimentos Específicos e uma redação dissertativa, podendo a nota objetiva do Enem 2026 compor a nota da 1ª fase quando for maior que ela. São convocados para a 2ª fase até 7 vezes o total de vagas por sistema de inscrição, e os convocados para cursos específicos de Artes, Música, Arquitetura e Urbanismo (Bauru) e Design (Bauru) fazem também uma Prova de Habilidades. A nota final é a média aritmética simples da 1ª e da 2ª fases (ou das três notas nos cursos com Prova de Habilidades), com classificação em ordem decrescente e 5 chamadas para matrícula virtual seguida de confirmação presencial na unidade do curso. Após a 2ª chamada, classificados não matriculados podem se inscrever em segunda opção de curso, e após a 5ª chamada os candidatos não convocados precisam confirmar interesse pela vaga para compor a lista adicional.",
   "vacanciesApprox": 5850,
   "vacanciesNote": "5.850 vagas no Concurso Vestibular Unesp 2027 (3.355 no SU, 1.628 na coluna EP e 867 na coluna EPPPI do Anexo I), dentro do total de 7.705 vagas da Unesp para 2027 somando Provão Paulista, Unesp-Enem e Meio de Ano.",
-  "feeNote": "Valor da taxa de inscrição a ser fixado pela Fundação Vunesp, com previsão de redução de 50% nos termos da Lei Estadual nº 12.782/2007 e isenção para candidatos socioeconomicamente carentes conforme critérios a serem definidos.",
+  "feeNote": "Redução de 50% ou isenção para quem cumpre os critérios do Manual, com pedidos de 24 a 30 de agosto de 2026. Alunos da rede estadual paulista e do Centro Paula Souza têm redução de 75%.",
   "documents": [
     {
       "label": "Resolução Unesp nº 26/2026 — Normas do Concurso Vestibular Unesp 2027",
@@ -15,8 +15,9 @@
       "publishedOn": "2026-07-08"
     }
   ],
-  "sourceName": "Unesp — Resolução do Concurso Vestibular 2027",
+  "sourceName": "Unesp — Resolução e Manual do Candidato do Vestibular Unesp 2027",
   "sourceUrl": "https://vestibular.unesp.br/Home/2027/resolucaovestibularunesp2027.pdf",
-  "checkedAt": "2026-11-21",
-  "nature": "official"
+  "checkedAt": "2026-12-13",
+  "nature": "official",
+  "feeCents": 22500
 }

@@ -1,0 +1,32 @@
+{
+  "id": "pvb-edition-ime-2027",
+  "type": "edition",
+  "examSlug": "ime",
+  "editionYear": 2027,
+  "howItWorks": "A inscrição é feita no portal do concurso do IME, escolhendo a Ativa (carreira de oficial engenheiro do Exército, 5 anos de curso) ou a Reserva. As provas são as mesmas para os dois. Na 1ª fase, é preciso média mínima de 5,0 e um mínimo de acertos em cada matéria. Na 2ª fase, cada matéria precisa de nota mínima 4,0, e a nota final é a média ponderada das provas da 2ª fase, com Matemática valendo mais. Os aprovados ainda passam por inspeção de saúde, exame de aptidão física e avaliação psicológica no IME, no Rio de Janeiro, antes da matrícula.",
+  "vacanciesApprox": 100,
+  "vacanciesNote": "100 vagas: 70 no CFG/Ativa (49 de ampla concorrência, 18 para pretos e pardos, 2 para indígenas e 1 para quilombolas) e 30 no CFG/Reserva (20 de ampla concorrência, 8 para pretos e pardos, 1 para indígenas e 1 para quilombolas).",
+  "feeCents": 14000,
+  "feeNote": "Pedido de isenção de 1º a 5 de junho de 2026, nas condições do edital.",
+  "documents": [
+    {
+      "label": "Edital nº 2/2026 — CFG/Ativa 2026/2027",
+      "url": "https://inscricoes.ime.eb.br/documentos/Edital_CFG_ATIVA_2026_2027.pdf",
+      "kind": "notice"
+    },
+    {
+      "label": "Edital nº 3/2026 — CFG/Reserva 2026/2027",
+      "url": "https://inscricoes.ime.eb.br/documentos/Edital_CFG_RESERVA_2026_2027.pdf",
+      "kind": "notice"
+    },
+    {
+      "label": "Manual do Candidato 2026",
+      "url": "https://inscricoes.ime.eb.br/documentos/Manual_do_Candidato_-_2026.pdf",
+      "kind": "guide"
+    }
+  ],
+  "sourceName": "IME — Edital nº 2/2026 do Concurso de Admissão CFG/Ativa 2026/2027",
+  "sourceUrl": "https://inscricoes.ime.eb.br/documentos/Edital_CFG_ATIVA_2026_2027.pdf",
+  "checkedAt": "2026-12-13",
+  "nature": "official"
+}
