@@ -4,6 +4,7 @@ import { Anton, Lexend } from "next/font/google";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MotionProvider } from "@/components/motion/motion-provider";
+import { siteDescription } from "@/lib/seo";
 import { siteName } from "@/lib/site";
 import "./globals.css";
 
@@ -26,8 +27,23 @@ export const metadata: Metadata = {
     default: siteName,
     template: `%s | ${siteName}`,
   },
-  description:
-    "Datas, regras, conteúdo e materiais oficiais das principais provas de entrada na faculdade do Brasil, com a fonte de cada informação.",
+  description: siteDescription,
+  applicationName: siteName,
+  openGraph: {
+    siteName,
+    locale: "pt_BR",
+    type: "website",
+    title: siteName,
+    description: siteDescription,
+  },
+  twitter: { card: "summary_large_image" },
+  // Codes from Google Search Console and Bing Webmaster Tools, set in Vercel.
+  verification: {
+    ...(process.env.PVB_GOOGLE_SITE_VERIFICATION ? { google: process.env.PVB_GOOGLE_SITE_VERIFICATION } : {}),
+    ...(process.env.PVB_BING_SITE_VERIFICATION
+      ? { other: { "msvalidate.01": process.env.PVB_BING_SITE_VERIFICATION } }
+      : {}),
+  },
 };
 
 export const viewport: Viewport = {

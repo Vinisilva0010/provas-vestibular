@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { openGraph } from "@/lib/seo";
 import { Professor } from "@/components/professor/professor";
 import { getDataset } from "@/lib/data/get-dataset";
 import { formatShortDate } from "@/lib/format";
@@ -7,6 +8,8 @@ import { collectSources, type SourceLink } from "@/lib/sources";
 export const metadata: Metadata = {
   title: "Fontes",
   description: "De onde vem cada informação do site: os editais e páginas oficiais de cada prova e a data em que foram conferidos.",
+  alternates: { canonical: "/fontes" },
+  openGraph: openGraph("/fontes", "Fontes", "De onde vem cada informação do site: os editais e páginas oficiais de cada prova e a data em que foram conferidos."),
 };
 
 function SourceList({ items }: { items: SourceLink[] }) {

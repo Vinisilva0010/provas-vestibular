@@ -24,9 +24,12 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   outputFileTracingRoot: projectRoot,
-  // Files read with fs at runtime when the cached dataset is refreshed.
+  // Files read with fs at runtime when the cached dataset is refreshed, and
+  // the fonts of the share images when those are drawn again.
   outputFileTracingIncludes: {
     "/**": ["./config/data-public-key.txt", "./test-vectors/dataset.json"],
+    "/opengraph-image": ["./src/assets/fonts/*.woff"],
+    "/provas/[slug]/opengraph-image": ["./src/assets/fonts/*.woff"],
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

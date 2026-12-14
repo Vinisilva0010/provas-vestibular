@@ -1,5 +1,5 @@
 import type { Dataset } from "./data/dataset";
-import { buildExamView, phaseFacts } from "./exam-view";
+import { buildExamView, finalResultEvent, phaseFacts } from "./exam-view";
 import { formatCurrencyCents, formatDateRange, formatNumber } from "./format";
 import { examFormatLabel, regionLabel } from "./labels";
 
@@ -23,9 +23,6 @@ export const comparisonLabels = [
   "Resultado",
 ] as const;
 
-/** Keys used in the data for the final result, in no particular order. */
-const finalResultKeys = new Set(["final-result", "result", "first-call"]);
-
 const notInformed = "Não informado";
 
 /** Facts of the latest edition of every exam, sorted by name. */
@@ -40,10 +37,7 @@ export function buildComparison(dataset: Dataset): ComparedExam[] {
       const examDays = events
         .filter((event) => event.category === "exam-day" && event.startDate)
         .map((event) => `${event.label}: ${formatDateRange(event.startDate as string, event.endDate)}`);
-      // The final result: the first dated event marked as such; otherwise the
-      // last dated result. Events are already sorted by date.
-      const results = events.filter((event) => event.category === "result" && event.startDate);
-      const lastResult = results.find((event) => finalResultKeys.has(event.key)) ?? results.at(-1);
+      const lastResult = finalResultEvent(events);
 
       const values: Record<(typeof comparisonLabels)[number], string> = {
         Instituição: exam.institution,

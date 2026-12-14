@@ -32,6 +32,17 @@ professores e cursinhos que acompanham vários calendários ao mesmo tempo.
 | Calculadora | Com o número de acertos, aplica as regras de eliminação do edital (Fuvest, ITA, IME, UERJ, Unesp e UFRGS) |
 | Fontes | Todos os links oficiais usados, por prova, com a data da conferência |
 | API | Leitura pública dos dados em JSON (`/api/provas`) |
+| llms.txt | Mapa do site em Markdown para assistentes de IA (`/llms.txt` e `/llms-full.txt`) |
+
+Para aparecer no Google e nas respostas de IAs, cada página tem título, descrição,
+endereço canônico e imagem de compartilhamento próprios. A página de cada prova tem a
+seção "Perguntas frequentes", com as mesmas respostas também em dados estruturados
+(FAQPage, Event e BreadcrumbList). Todas as respostas saem dos dados oficiais. O Google
+deixou de mostrar o resultado especial de perguntas frequentes em 2026; para ele, o que
+conta é o texto visível da seção. O llms.txt não é usado pela busca do Google e vai com
+`noindex` para não aparecer como página repetida. A
+verificação do Google Search Console e do Bing usa as variáveis
+`PVB_GOOGLE_SITE_VERIFICATION` e `PVB_BING_SITE_VERIFICATION` na Vercel.
 
 ## 5. Tecnologias
 
