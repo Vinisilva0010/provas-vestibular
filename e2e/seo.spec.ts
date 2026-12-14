@@ -54,10 +54,13 @@ test("share images are PNG files", async ({ request }) => {
 test("llms.txt gives AI assistants a map of the site", async ({ request }) => {
   const short = await request.get("/llms.txt");
   expect(short.headers()["content-type"]).toContain("text/markdown");
+  expect(short.headers()["x-robots-tag"]).toBe("noindex");
   const body = await short.text();
   expect(body.startsWith("# Provas para entrar na faculdade")).toBe(true);
   expect(body).toContain("/provas/fuvest)");
 
-  const full = await (await request.get("/llms-full.txt")).text();
+  const fullResponse = await request.get("/llms-full.txt");
+  expect(fullResponse.headers()["x-robots-tag"]).toBe("noindex");
+  const full = await fullResponse.text();
   expect(full).toContain("### Quando é a prova da Fuvest 2027?");
 });

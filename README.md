@@ -21,7 +21,7 @@ The interface is in Brazilian Portuguese. Code, comments and this file are in En
 | `/calculadora` | From the number of correct answers, applies the elimination rules of the notice (Fuvest, ITA, IME, UERJ, Unesp, UFRGS) |
 | `/fontes` | Every official source used, by exam, with the day it was checked |
 | `/api/provas`, `/api/provas/<slug>` | Public read-only JSON API |
-| `/llms.txt`, `/llms-full.txt` | Markdown map of the site for AI assistants; the full one carries every exam's answers |
+| `/llms.txt`, `/llms-full.txt` | Markdown map of the site for AI tools that read it; the full one carries every exam's answers. Sent with `X-Robots-Tag: noindex`; Google Search does not use it |
 
 ## Search engines and AI assistants
 
@@ -29,7 +29,9 @@ The interface is in Brazilian Portuguese. Code, comments and this file are in En
   (`opengraph-image`, drawn from the data with Lexend bundled in `src/assets/fonts`).
 - Exam pages carry structured data (`BreadcrumbList`, `FAQPage` and one `Event` per
   exam day) and a visible "Perguntas frequentes" section with the same answers. Every
-  answer comes from the official data; nothing is written by hand.
+  answer comes from the official data; nothing is written by hand. Google stopped
+  showing FAQ rich results in 2026, so the visible section is what counts there; the
+  `FAQPage` markup stays for other search engines and tools that read it.
 - `sitemap.xml` lists every exam and study plan, with the day each exam was last
   checked. `robots.txt` allows every crawler, AI crawlers included.
 - Search Console and Bing Webmaster Tools are verified through the optional variables
