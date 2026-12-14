@@ -21,6 +21,19 @@ The interface is in Brazilian Portuguese. Code, comments and this file are in En
 | `/calculadora` | From the number of correct answers, applies the elimination rules of the notice (Fuvest, ITA, IME, UERJ, Unesp, UFRGS) |
 | `/fontes` | Every official source used, by exam, with the day it was checked |
 | `/api/provas`, `/api/provas/<slug>` | Public read-only JSON API |
+| `/llms.txt`, `/llms-full.txt` | Markdown map of the site for AI assistants; the full one carries every exam's answers |
+
+## Search engines and AI assistants
+
+- Every page has its own title, description, canonical address and share image
+  (`opengraph-image`, drawn from the data with Lexend bundled in `src/assets/fonts`).
+- Exam pages carry structured data (`BreadcrumbList`, `FAQPage` and one `Event` per
+  exam day) and a visible "Perguntas frequentes" section with the same answers. Every
+  answer comes from the official data; nothing is written by hand.
+- `sitemap.xml` lists every exam and study plan, with the day each exam was last
+  checked. `robots.txt` allows every crawler, AI crawlers included.
+- Search Console and Bing Webmaster Tools are verified through the optional variables
+  below; set them in Vercel and redeploy.
 
 ## How the data flows
 
@@ -64,6 +77,8 @@ To read the published data instead, set in `.env.local`:
 | `PVB_INDEX_REF` | site and data tool | Reference of the signed index |
 | `PVB_SIGNING_KEY` | data tool only | Private signing key; never on the server or in git |
 | `NEXT_PUBLIC_SITE_URL` | site | Public address, for the sitemap and links |
+| `PVB_GOOGLE_SITE_VERIFICATION` | site, optional | Code of the Google Search Console HTML tag |
+| `PVB_BING_SITE_VERIFICATION` | site, optional | Code of the Bing Webmaster Tools `msvalidate.01` tag |
 
 ## Changing the data
 
