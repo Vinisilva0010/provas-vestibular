@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { openGraph } from "@/lib/seo";
 import { FirstPhaseCalculator } from "@/components/calculator/first-phase-calculator";
 import { Professor } from "@/components/professor/professor";
 
@@ -6,6 +7,8 @@ export const metadata: Metadata = {
   title: "Calculadora da 1ª fase",
   description:
     "Digite seus acertos e veja se você passa pelas regras de eliminação da Fuvest, do ITA, do IME, da UERJ, da Unesp e da UFRGS.",
+  alternates: { canonical: "/calculadora" },
+  openGraph: openGraph("/calculadora", "Calculadora da 1ª fase", "Digite seus acertos e veja se você passa pelas regras de eliminação da Fuvest, do ITA, do IME, da UERJ, da Unesp e da UFRGS."),
 };
 
 export default function CalculatorPage() {

@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
+import { openGraph } from "@/lib/seo";
 import { ExamFinder } from "@/components/exams/exam-finder";
 import { Professor } from "@/components/professor/professor";
 import { getDataset } from "@/lib/data/get-dataset";
 import type { ExamCard } from "@/lib/exam-filter";
 
 export const metadata: Metadata = {
-  title: "Todas as provas",
+  title: "Vestibulares e Enem: lista das provas com datas e editais",
   description: "Lista das provas de entrada na faculdade com datas, regras e documentos oficiais conferidos.",
+  alternates: { canonical: "/provas" },
+  openGraph: openGraph("/provas", "Vestibulares e Enem: lista das provas com datas e editais", "Lista das provas de entrada na faculdade com datas, regras e documentos oficiais conferidos."),
 };
 
 export default async function ExamsPage() {

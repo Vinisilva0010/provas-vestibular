@@ -88,3 +88,15 @@ export function phaseFacts(phase: PhaseNumbers): string[] {
   if (phase.maxScore) facts.push(`${phase.maxScore} pontos`);
   return facts;
 }
+
+/** Keys used in the data for the final result. */
+const finalResultKeys = new Set(["final-result", "result", "first-call"]);
+
+/**
+ * The final result of an edition: the first dated event marked as the final
+ * result; otherwise the last dated result. Expects events sorted by date.
+ */
+export function finalResultEvent(events: ExamEvent[]): ExamEvent | undefined {
+  const results = events.filter((event) => event.category === "result" && event.startDate);
+  return results.find((event) => finalResultKeys.has(event.key)) ?? results.at(-1);
+}

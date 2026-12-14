@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { openGraph } from "@/lib/seo";
 import { ExamComparer } from "@/components/compare/exam-comparer";
 import { Professor } from "@/components/professor/professor";
 import { buildComparison } from "@/lib/compare";
@@ -7,6 +8,8 @@ import { getDataset } from "@/lib/data/get-dataset";
 export const metadata: Metadata = {
   title: "Comparar provas",
   description: "Coloque até três provas lado a lado: taxa, vagas, fases, dias de prova e resultado.",
+  alternates: { canonical: "/comparar" },
+  openGraph: openGraph("/comparar", "Comparar provas", "Coloque até três provas lado a lado: taxa, vagas, fases, dias de prova e resultado."),
 };
 
 export default async function ComparePage() {

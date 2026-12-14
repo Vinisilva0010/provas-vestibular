@@ -6,7 +6,10 @@ import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button";
 import { getStudyPlan, studyPlans } from "@/content/study-plans";
 import { getDataset } from "@/lib/data/get-dataset";
+import { JsonLd } from "@/components/seo/json-ld";
 import { buildExamView } from "@/lib/exam-view";
+import { articles, breadcrumbJsonLd, clip, examLabel, openGraph } from "@/lib/seo";
+import { resolveSiteUrl } from "@/lib/site-url";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -18,11 +21,15 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const view = buildExamView(await getDataset(), slug);
-  if (!view || !getStudyPlan(slug)) return { title: "Plano não encontrado" };
-  return {
-    title: `Plano de estudo para a ${view.exam.shortName}`,
-    description: `Plano de estudo da ${view.exam.shortName} dividido em base, prática e reta final, com horas por matéria.`,
-  };
+  const plan = getStudyPlan(slug);
+  if (!view || !plan) return { title: "Plano não encontrado" };
+  const a = articles(slug);
+  const title = `Plano de estudo ${a.of} ${examLabel(view)}: semanas e horas por matéria`;
+  const description = clip(
+    `Plano de estudo ${a.of} ${examLabel(view)} até o dia da prova, em base, prática e reta final. ${plan.basis}`,
+  );
+  const path = `/provas/${slug}/plano`;
+  return { title, description, alternates: { canonical: path }, openGraph: openGraph(path, title, description, "article") };
 }
 
 export default async function StudyPlanPage({ params }: Props) {
@@ -35,8 +42,18 @@ export default async function StudyPlanPage({ params }: Props) {
     event.category === "exam-day" && event.startDate ? [{ label: event.label, startDate: event.startDate }] : [],
   );
 
+  const base = resolveSiteUrl(process.env);
+
   return (
     <main className="mx-auto max-w-7xl px-5 pt-10">
+      <JsonLd
+        data={breadcrumbJsonLd(base, [
+          { name: "Início", path: "/" },
+          { name: "Provas", path: "/provas" },
+          { name: view.exam.shortName, path: `/provas/${slug}` },
+          { name: "Plano de estudo", path: `/provas/${slug}/plano` },
+        ])}
+      />
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <Badge tone="violet" className="text-lg">

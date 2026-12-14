@@ -12,7 +12,23 @@ import { Badge } from "@/components/ui/badge";
 import { ButtonLink, buttonClasses } from "@/components/ui/button";
 import { Tabs } from "@/components/ui/tabs";
 import { getDataset } from "@/lib/data/get-dataset";
+import { ExamFaq } from "@/components/exam/exam-faq";
+import { JsonLd } from "@/components/seo/json-ld";
 import { buildExamView } from "@/lib/exam-view";
+import { formatShortDate } from "@/lib/format";
+import {
+  articles,
+  breadcrumbJsonLd,
+  examCheckedAt,
+  examDescription,
+  examEventsJsonLd,
+  examFaq,
+  examLabel,
+  examTitle,
+  faqJsonLd,
+  openGraph,
+} from "@/lib/seo";
+import { resolveSiteUrl } from "@/lib/site-url";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -25,21 +41,41 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const view = buildExamView(await getDataset(), slug);
   if (!view) return { title: "Prova não encontrada" };
+  const title = examTitle(view);
+  const description = examDescription(view);
+  const path = `/provas/${slug}`;
   return {
-    title: `${view.exam.shortName}: datas, como é a prova e documentos oficiais`,
-    description: view.exam.summary,
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: openGraph(path, title, description, "article"),
   };
 }
 
 export default async function ExamPage({ params }: Props) {
   const { slug } = await params;
-  const view = buildExamView(await getDataset(), slug);
+  const dataset = await getDataset();
+  const view = buildExamView(dataset, slug);
   if (!view) notFound();
 
   const { exam, edition, structure, events, editionYear, dateItems } = view;
+  const base = resolveSiteUrl(process.env);
+  const faq = examFaq(view);
+  const checkedAt = examCheckedAt(dataset, slug);
 
   return (
     <main>
+      <JsonLd
+        data={[
+          breadcrumbJsonLd(base, [
+            { name: "Início", path: "/" },
+            { name: "Provas", path: "/provas" },
+            { name: exam.shortName, path: `/provas/${exam.slug}` },
+          ]),
+          faqJsonLd(faq),
+          ...examEventsJsonLd(view, base),
+        ]}
+      />
       <section className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pt-10 lg:grid-cols-[1.25fr_1fr] lg:pt-14">
         <div>
           <div className="flex flex-wrap gap-3">
@@ -92,6 +128,12 @@ export default async function ExamPage({ params }: Props) {
           ]}
         />
       </section>
+
+      <ExamFaq
+        title={`Perguntas frequentes sobre ${articles(exam.slug).the} ${examLabel(view)}`}
+        items={faq}
+        checkedAt={checkedAt ? formatShortDate(checkedAt) : undefined}
+      />
     </main>
   );
 }

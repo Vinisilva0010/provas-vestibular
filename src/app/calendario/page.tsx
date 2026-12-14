@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
+import { openGraph } from "@/lib/seo";
 import { CalendarBoard } from "@/components/calendar/calendar-board";
 import { Professor } from "@/components/professor/professor";
 import { buildCalendar } from "@/lib/calendar";
 import { getDataset } from "@/lib/data/get-dataset";
 
 export const metadata: Metadata = {
-  title: "Calendário das provas",
+  title: "Calendário dos vestibulares e do Enem: todas as datas",
   description: "Todas as datas das provas de entrada na faculdade em um só lugar, no horário de Brasília.",
+  alternates: { canonical: "/calendario" },
+  openGraph: openGraph("/calendario", "Calendário dos vestibulares e do Enem: todas as datas", "Todas as datas das provas de entrada na faculdade em um só lugar, no horário de Brasília."),
 };
 
 export default async function CalendarPage() {
